@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Zigallery</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="bar">
+  <h1 id="title">Zigallery</h1>
+  <div class="controls">
+    <button id="prev" type="button" disabled>&#8592; Prev</button>
+    <span id="pageInfo" class="page-info">-</span>
+    <button id="next" type="button" disabled>Next &#8594;</button>
+    <button id="refresh" type="button">Refresh</button>
+  </div>
+</header>
+<p id="status" class="status" role="status">Loading…</p>
+<main id="grid" class="grid"></main>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,9 +1,14 @@
 {
   "title": "Zig Gallery",
   "port": 8087,
-  "pug": "gallery5",
   "imageFolder": "/srv/http/img",
-  "date_subfolder":false,
+  "date_subfolder": false,
   "imageExtensions": [".jpg", ".jpeg", ".png", ".webp", ".gif"],
-  "max_thumb_size": 175
+  "max_thumb_size": 175,
+
+  "_comment_performance": "Optional performance controls. All are per-server limits, never a cap on how many files the library may hold.",
+  "page_size": 60,
+  "thumbnail_concurrency": 4,
+  "hash_concurrency": 2,
+  "work_queue_limit": 64
 }

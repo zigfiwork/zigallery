@@ -1,3 +1,4 @@
 node_modules/*
 config.json
 git_c_p.sh
+.testtmp/
